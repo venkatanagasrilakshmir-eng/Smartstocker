@@ -1,2 +1,0 @@
-# Smartstocker
- wantappbyusingfronendandbackenddevelopmentandusinghtml,css ,Javascript fordesigningUserlogin,shopprofilesetupAdd/update/deleteproductswithcost,sellingpriceautomaticstockdeductiononsalesexpenseentryandsupplierpaymenttrackingDaily/weekly/monthlysalesreportsandsummarieslow-stock alerts,reorder remindersSimple dashboard with charts and quick KPI tiles
